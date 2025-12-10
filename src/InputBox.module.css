@@ -1,0 +1,11 @@
+.inputbox{
+    width: 80%;
+    height: 50px;
+    float: left;
+    border-radius: 20px;
+    font-size: x-large;
+    margin-bottom: 5px;
+    font-family: 'Courier New', Courier, monospace;
+    border: 4px groove transparent;
+    border-image: linear-gradient(to right, rgb(2, 2, 59), rgb(174, 42, 240),rgb(59, 124, 174),rgb(142, 125, 142)) 3;
+}
